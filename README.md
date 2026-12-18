@@ -4,6 +4,10 @@ A simple browser-based aim training game built with HTML, CSS and vanilla JavaSc
 
 Practice your aiming skills, track your accuracy and challenge yourself to get the highest score.
 
+## Live Demo on GitHub Pages
+
+[Play Aim Trainer](https://uronilprod.github.io/aim-trainer/)
+
 ## Features
 
 - **Infinity Mode** - practice without a time limit.
